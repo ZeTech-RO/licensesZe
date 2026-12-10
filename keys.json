@@ -9,5 +9,14 @@
 	"TEST-0000-0000": {
 		"systems": ["ZeTech_CombatSystem"],
 		"expires": 1893456000
+	},
+		"WXYZ-9876-QSDA": {
+		"systems": ["ZeTech_UISystem"]
+	},
+		"WXYZ-9856-QWER": {
+		"systems": ["ZeTech_LockerSystem"]
+	},
+		"WXYZ-1876-QWER": {
+		"systems": ["ZeTech_NepoSystem"]
 	}
 }
