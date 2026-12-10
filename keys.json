@@ -35,5 +35,10 @@
     "systems": [
       "ZeTech_ShopSystem"
     ]
+  },
+  "ZeTech-DSWP-ESFFCOIX-RKZEUO9": {
+    "systems": [
+      "ZeTech_TrainingSystemBundle"
+    ]
   }
 }
