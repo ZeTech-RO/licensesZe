@@ -1,7 +1,7 @@
 [
 	"ZeTech_CombatSystem",
 	"ZeTech_ShopSystem",
-	"ZeTech_UISystem",
+	"ZeTech_OverHeadGUI",
 	"ZeTech_LockerSystem",
-	"ZeTech_TrainingSystemB"
+	"ZeTech_TrainingSystemBundle"
 ]
