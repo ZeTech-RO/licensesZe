@@ -4,10 +4,10 @@
 		"expires": 1798768000
 	},
 	"WXYZ-9876-QWER": {
-		"systems": ["ZeTech_ShopSystem", "ZeTech_UISystem"]
+		"systems": ["ZeTech_ShopSystem"]
 	},
 	"TEST-0000-0000": {
-		"systems": ["ZeTech_CombatSystem", "ZeTech_ShopSystem", "ZeTech_UISystem"],
+		"systems": ["ZeTech_CombatSystem"],
 		"expires": 1893456000
 	}
 }
