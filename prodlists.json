@@ -1,7 +1,8 @@
 [
-	"ZeTech_CombatSystem",
-	"ZeTech_ShopSystem",
-	"ZeTech_OverHeadGUI",
-	"ZeTech_LockerSystem",
-	"ZeTech_TrainingSystemBundle"
+  "ZeTech_CombatSystem",
+  "ZeTech_ShopSystem",
+  "ZeTech_OverHeadGUI",
+  "ZeTech_LockerSystem",
+  "ZeTech_TrainingSystemBundle",
+  "ASDDA"
 ]
