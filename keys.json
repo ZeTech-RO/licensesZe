@@ -1,22 +1,34 @@
 {
-	"ABCD-1234-EFGH": {
-		"systems": ["ZeTech_CombatSystem"],
-		"expires": 1798768000
-	},
-	"ZeTech-OVGH-123478YZ-XCZNJKB": {
-		"systems": ["ZeTech_OverHeadGUI"]
-	},
-	"TEST-0000-0000": {
-		"systems": ["ZeTech_CombatSystem"],
-		"expires": 1893456000
-	},
-	"WXYZ-9876-QSDA": {
-		"systems": ["ZeTech_OverHeadGUI"]
-	},
-	"ZeTech-LKS1-12389089-ASDNOKD": {
-		"systems": ["ZeTech_LockerSystem"]
-	},
-	"ZeTech-TSSB-2149076t-SAODJPD": {
-		"systems": ["ZeTech_TrainingSystemBundle"]
-	}
+  "ABCD-1234-EFGH": {
+    "systems": [
+      "ZeTech_CombatSystem"
+    ],
+    "expires": 1793756760
+  },
+  "ZeTech-OVGH-123478YZ-XCZNJKB": {
+    "systems": [
+      "ZeTech_OverHeadGUI"
+    ]
+  },
+  "TEST-0000-0000": {
+    "systems": [
+      "ZeTech_CombatSystem"
+    ],
+    "expires": 1893456000
+  },
+  "WXYZ-9876-QSDA": {
+    "systems": [
+      "ZeTech_OverHeadGUI"
+    ]
+  },
+  "ZeTech-LKS1-12389089-ASDNOKD": {
+    "systems": [
+      "ZeTech_LockerSystem"
+    ]
+  },
+  "ZeTech-TSSB-2149076t-SAODJPD": {
+    "systems": [
+      "ZeTech_TrainingSystemBundle"
+    ]
+  }
 }
