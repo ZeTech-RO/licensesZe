@@ -40,5 +40,10 @@
     "systems": [
       "ZeTech_TrainingSystemBundle"
     ]
+  },
+  "ZeTech-JB8E-Y4G872RX-LQAFQ6C": {
+    "systems": [
+      "ZeTech_TeamChanger"
+    ]
   }
 }
