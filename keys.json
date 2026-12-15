@@ -39,11 +39,13 @@
   "ZeTech-DSWP-ESFFCOIX-RKZEUO9": {
     "systems": [
       "ZeTech_TrainingSystemBundle"
-    ]
+    ],
+    "expires": 1791348600
   },
   "ZeTech-JB8E-Y4G872RX-LQAFQ6C": {
     "systems": [
       "ZeTech_TeamChanger"
-    ]
+    ],
+    "expires": 1791348600
   }
 }
