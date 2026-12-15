@@ -11,17 +11,6 @@
     ],
     "expires": 1783399860
   },
-  "12qw": {
-    "systems": [
-      "ZeTech_CombatSystem"
-    ],
-    "expires": 1893456000
-  },
-  "WXYZ-9876-QSDA": {
-    "systems": [
-      "ZeTech_OverHeadGUI"
-    ]
-  },
   "ZeTech-LKS1-12389089-ASDNOKD": {
     "systems": [
       "ZeTech_LockerSystem"
