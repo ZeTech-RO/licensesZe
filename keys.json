@@ -24,12 +24,14 @@
   "ZeTech-LKS1-12389089-ASDNOKD": {
     "systems": [
       "ZeTech_LockerSystem"
-    ]
+    ],
+    "expires": 1788843060
   },
   "ZeTech-TSSB-2149076t-SAODJPD": {
     "systems": [
       "ZeTech_TrainingSystemBundle"
-    ]
+    ],
+    "expires": 1788843060
   },
   "ZeTech-YWCM-N5X3-BYAY": {
     "systems": [
