@@ -1,10 +1,4 @@
 {
-  "ABCD-1234-EFGH": {
-    "systems": [
-      "ZeTech_CombatSystem"
-    ],
-    "expires": 1793756760
-  },
   "ZeTech-OVGH-123478YZ-XCZNJKB": {
     "systems": [
       "ZeTech_OverHeadGUI"
