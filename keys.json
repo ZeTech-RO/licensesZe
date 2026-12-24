@@ -53,5 +53,11 @@
     "systems": [
       "ZeTech_OverHeadGUI"
     ]
+  },
+  "ZeTech-ZJBVS-Z8ZJT-P2HQF": {
+    "systems": [
+      "ZeTech_TeamChanger"
+    ],
+    "expires": 1800677700
   }
 }
